@@ -5,7 +5,7 @@
 <main id="main">
     <section class="hero dark">
       <figure class="hero__photo">
-        <img src="{asset('assets/img/hero-ropes.jpg')}" alt="An athlete whipping heavy battle ropes on a concrete rooftop, shot in black and white">
+        <img src="{asset('assets/img/hero-ropes.jpg')}" alt="An athlete whipping heavy battle ropes in a concrete parking deck, shot in black and white">
       </figure>
       <span class="reg reg--tr" aria-hidden="true">+</span>
       <span class="reg reg--bl" aria-hidden="true">+</span>
@@ -24,16 +24,16 @@
           <aside class="next" aria-label="Next class">
             <div class="ring"><span>45<small>MIN</small></span></div>
             <div>
-              <p class="kicker">Next up, today 5:30 PM</p>
+              <p class="kicker">Next up, Friday 5:30 PM</p>
               <h2>Ignite 45</h2>
               <p>With Coach Dani Reyes. Treadmill and floor intervals that live in zones 4 and 5.</p>
-              <div class="meta"><span class="meter" data-peak="5" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>3 of 24 spots left</span></div>
+              <div class="meta"><span class="meter" data-peak="5" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>4 of 24 spots left</span></div>
               <a class="btn btn--sm" href="{resolve('/contact/')}">Grab a spot</a>
             </div>
           </aside>
         </div>
         <div class="hero-stats">
-          <div><strong>24</strong><span>Classes every day</span></div>
+          <div><strong>28</strong><span>Classes every week</span></div>
           <div><strong>1,300+</strong><span>Members on the floor</span></div>
           <div><strong>4.9</strong><span>Average class rating</span></div>
         </div>
@@ -83,7 +83,7 @@
             </div>
           </article>
           <article class="class-card z4">
-            <figure class="class-card__media"><img src="{asset('assets/img/class-ride.jpg')}" alt="Rows of indoor cycling bikes lined up across a bright studio floor" loading="lazy"></figure>
+            <figure class="class-card__media"><img src="{asset('assets/img/class-ride.jpg')}" alt="Exercise bikes, benches and dumbbell racks across a bright studio floor" loading="lazy"></figure>
             <div class="class-card__body">
               <h3>Ride</h3>
               <div class="meta"><span>45 min</span><span>Cycle</span><span class="meter" data-peak="4" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="sr-only">Peaks in zone 4 of 5</span></div>
@@ -200,7 +200,7 @@
           <h2 id="coach-title">Coaching that reads the data.</h2>
           <p class="lead">Athlete members get a coach who reviews your heart-rate history, sets your zones from a real test, and writes the next twelve weeks around it.</p>
           <ul class="ticks">
-            <li>A 30-minute assessment and body composition scan to start</li>
+            <li>An assessment and a body composition scan to start</li>
             <li>Zones set from your own threshold test, not an age formula</li>
             <li>Two 1:1 sessions a month, plus weekly check-ins</li>
             <li>A fresh program every twelve weeks</li>
@@ -208,7 +208,7 @@
           <a class="btn btn--ink" href="{resolve('/pricing/')}">See the Athlete plan <span class="arr" aria-hidden="true">&rarr;</span></a>
         </div>
         <figure class="chart">
-          <figcaption><span>Ignite 45, member 0412</span><span>Avg 158 bpm, 11 min in Z5</span></figcaption>
+          <figcaption><span>Ignite 45, member 0412</span><span>Avg 158 bpm, 6 min in Z5</span></figcaption>
           <svg viewBox="0 0 560 260" role="img" aria-labelledby="chart-t chart-d">
             <title id="chart-t">Heart rate across one Ignite class</title>
             <desc id="chart-d">The line warms up through zones 1 and 2, then spikes into zone 5 six times during intervals before cooling back down to zone 1 by minute 45.</desc>

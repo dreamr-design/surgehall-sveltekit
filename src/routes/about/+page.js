@@ -1,1 +1,1 @@
-export const load = () => ({"title":"About Surgehall: the story, the coaches, the rules of the floor","description":"Surgehall started in 2017 with nine bikes in an old tire shop in Denver's RiNo district. Meet the six coaches and read the rules every member trains by."});
+export const load = () => ({"title":"About Surgehall: the story, the coaches, the rules of the floor","description":"Surgehall started in 2017 with nine bikes in an old tire shop in Denver's RiNo district. Meet the six lead coaches and read the rules every member trains by."});

@@ -60,6 +60,7 @@
               <li>Your own strap to keep</li>
               <li>Monthly body composition scan</li>
               <li>Two guest passes a month</li>
+              <li>Recovery room: sauna and cold plunge</li>
             </ul>
             <a class="btn" href="{resolve('/contact/')}">Go unlimited <span class="arr" aria-hidden="true">&rarr;</span></a>
           </article>
@@ -73,7 +74,7 @@
               <li>Two 1:1 coaching sessions a month</li>
               <li>Zones set from a threshold test</li>
               <li>A fresh twelve-week program</li>
-              <li>Recovery room: sauna and cold plunge</li>
+              <li>Four guest passes a month</li>
             </ul>
             <a class="btn btn--ghost" href="{resolve('/contact/')}">Book an assessment</a>
           </article>

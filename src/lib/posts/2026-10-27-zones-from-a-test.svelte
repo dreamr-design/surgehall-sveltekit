@@ -7,12 +7,12 @@
 </script>
 
 <p>Every week someone walks into Surgehall, straps on a monitor, and asks why the screen says they are in zone 3 when their watch says zone 5. The answer is almost always the same: the watch is using a formula, and the formula has never met them.</p>
-<p>The classic version is 220 minus your age. It was never meant to be a personal number. It is an average drawn from a crowd, and the spread around it is wide: two 40-year-olds can have maximum heart rates twenty beats apart and both be perfectly healthy. Build your zones on the wrong top number and every zone above it is wrong too.</p>
+<p>The classic version is 220 minus your age. It was never meant to be a personal number. It is an average drawn from a crowd, and the spread around it is wide: two 40-year-olds can have maximum heart rates twenty beats apart and both be perfectly healthy. Build your zones on the wrong top number and every zone below it is wrong too.</p>
 
 <h2>What the formula gets wrong</h2>
 <p>A zone is only useful if it means the same effort for you on every visit. When the top of the scale is a guess, a trained runner spends Ignite stuck in zone 3 wondering why it feels easy, and a new member hits zone 5 on the warm-up and thinks they are failing. Neither is true. The scale is simply pointed at someone else.</p>
 <blockquote>
-  <p>We stopped coaching to the formula in 2022. Within a month, half the room said the same thing: class finally felt like it was built for me.</p>
+  <p>We stopped coaching Athlete members to the formula in 2022. Within a month, half of them said the same thing: class finally felt like it was built for me.</p>
 </blockquote>
 <p>So every Athlete member, and anyone else who asks, starts with a threshold test. It gives us a number that belongs to you: the heart rate you can hold, hard but steady, for a sustained effort.</p>
 

@@ -19,7 +19,7 @@
   <li>One strength day: Iron, where every set is logged and the weight goes up when you do.</li>
   <li>One easy day: Flow, which counts as training, not a day off.</li>
 </ul>
-<p>Keep the same days and times each week. A coach who sees you at 6 AM every Tuesday learns your name by week two, and a regular in the next bike notices when you skip.</p>
+<p>Keep the same days and times each week. A coach who sees you at 6 AM every Wednesday learns your name by week two, and a regular on the next bike notices when you skip.</p>
 <blockquote>
   <p>The members who stay are not the fittest ones. They are the ones who booked next week before they left the building.</p>
 </blockquote>
@@ -28,6 +28,6 @@
 <p>After every class you get a zone report: minutes in each zone, your peak, your average. By week four you have a dozen of them. Put two side by side, the same format a few weeks apart. Most new members see the same workout land a zone lower, or the same zone hold longer. That is the moment training stops feeling like punishment and starts feeling like progress.</p>
 
 <h2>The one habit</h2>
-<p>Here it is: book your next class before you leave. The 214 January starters who did it in their first month were nearly twice as likely to still be training in April. Do it on the screen by the door, on your phone in the locker room, or just tell whoever is at the desk.</p>
-<p>If you have not taken your first class yet, it is free. <a href="{resolve('/contact/')}">Pick a time</a>, borrow a strap, and when you are ready for more, start with the <a href="{resolve('/pricing/')}">Starter 8</a>. Eight classes a month is exactly the rhythm above, with a little room to spare.</p>
+<p>Here it is: book your next class before you leave. Of the 214 January starters, the ones who did it in their first month were nearly twice as likely as the rest to still be training in April. Do it on the screen by the door, on your phone in the locker room, or just tell whoever is at the desk.</p>
+<p>If you have not taken your first class yet, it is free. <a href="{resolve('/contact/')}">Pick a time</a>, borrow a strap, and when you are ready for more, start with the <a href="{resolve('/pricing/')}">Starter 8</a>. Eight classes a month covers two a week. Once three a week sticks, Unlimited is the better deal.</p>
 <p><em>Theo Lindqvist, Row lead and new member coach</em></p>

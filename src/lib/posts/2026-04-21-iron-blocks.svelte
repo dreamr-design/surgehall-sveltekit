@@ -12,7 +12,7 @@
 <p>The first week sets the working weights. You squat, press and pull at about 70 percent of your best single, for four sets of eight. It should feel like work you could repeat tomorrow. Iron peaks in zone 3, and week one rarely gets past the bottom of it. Log every set. The number you write down in week one is the number we build from.</p>
 
 <h2>Week two: push</h2>
-<p>Week two adds weight and takes away reps: five sets of five, around 80 percent. This is where the room gets quiet between sets and loud during them. If the log says you moved the bar cleanly in week one, you add 5 pounds on upper body lifts and 10 on lower. If it says you ground out the last rep, you stay where you are.</p>
+<p>Week two adds weight and takes away reps: five sets of five, around 80 percent. This is where the room gets quiet between sets and loud during them. If the log says you moved the bar cleanly in week one, you take the whole jump. If it says you ground out the last rep, you take half of it.</p>
 <blockquote>
   <p>The plan is a guess made on Monday. The bar tells you the truth on Thursday. Listen to the bar.</p>
 </blockquote>

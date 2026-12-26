@@ -28,5 +28,5 @@
 
 <h2>Try it on your next row</h2>
 <p>Next time you are on a machine, set the monitor to show stroke rate and hold 20 for five minutes. Count one on the drive, two and three on the way back. It will feel too slow. Look at your split anyway.</p>
-<p>Row is thirty minutes long, the shortest class on the schedule, and kind to every joint you have. <a href="{resolve('/contact/')}">Book a seat upstairs</a>, and I will watch your slide for you.</p>
+<p>Row is thirty minutes long, the shortest class on the schedule, and easy on the joints. <a href="{resolve('/contact/')}">Book a seat upstairs</a>, and I will watch your slide for you.</p>
 <p><em>Theo Lindqvist, Row lead</em></p>
