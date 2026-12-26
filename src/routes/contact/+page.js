@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Book a free class or ask a coach: Surgehall Athletic Club","description":"Claim your free first class, ask about memberships or coaching, or find the club at 1180 Foundry Lane in Denver. A coach answers every message within one business day."});

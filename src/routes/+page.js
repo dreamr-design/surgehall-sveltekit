@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Surgehall Athletic Club: heart-rate coded training in Denver","description":"Surgehall is a high-energy training club in Denver's RiNo district. HIIT, strength, cycle, row, and mobility classes, all coded by heart-rate zone, plus 1:1 coaching."});

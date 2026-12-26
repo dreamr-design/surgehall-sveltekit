@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Memberships and class packs: Surgehall Athletic Club","description":"Surgehall memberships: a ten-class pack, Starter 8, Unlimited, and the Athlete plan with 1:1 coaching. Pay monthly or save 15% annually. Your first class is free."});
