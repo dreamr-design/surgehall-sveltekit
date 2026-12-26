@@ -30,6 +30,6 @@
 <p>Last autumn Marcus and I tracked twenty-two Iron regulars for one block. Half added a Wednesday Flow, half did not. After three weeks the Flow group had gained, on average, two inches of depth in their squat, measured against a box. The other group gained a quarter inch. Small numbers, but the lifters noticed, and nine of the eleven kept coming.</p>
 
 <h2>How to fit it in</h2>
-<p>Most members land on three hard sessions and one Flow a week, and that is what I recommend. Put it the night after your hardest class, or on Saturday morning before brunch. Flow runs five times a week, and the 7 PM Monday class is the quietest hour in the building.</p>
+<p>Most members land on one hard class, one Iron and one Flow a week, and that is what I recommend. Put it the night after your hardest class, or on Saturday morning before brunch. Flow runs five times a week, and the 7 PM Monday class is a quiet way to end the first day back.</p>
 <p>New to Surgehall? Your first class is free, whichever format you pick. <a href="{resolve('/contact/')}">Book a Flow</a> and bring socks. The floor is cold in March.</p>
 <p><em>Jess Albright, Flow lead</em></p>

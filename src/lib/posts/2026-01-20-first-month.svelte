@@ -6,7 +6,7 @@
   import { resolve } from '$app/paths';
 </script>
 
-<p>January is our busiest month for new faces. Last year 214 people took their first Surgehall class between New Year's Day and the end of the month. By April, about 60 percent of them were still training with us. We went back through the zone reports to see what the ones who stayed had in common, and the answer was not fitness. It was a handful of habits anyone can copy.</p>
+<p>January is our busiest month for new faces. Last year 43 people took their first Surgehall class between New Year's Day and the end of the month. By April, about 60 percent of them were still training with us. We went back through the zone reports to see what the ones who stayed had in common, and the answer was not fitness. It was a handful of habits anyone can copy.</p>
 
 <h2>Week one: two classes, two formats</h2>
 <p>Book two classes, not five. Pick one that peaks high, like Ignite or Ride, and one that peaks low, like Flow or Row at an easy pace. You are not there to win either one. You are there to learn what each zone feels like from the inside, so the colors on the screen start to mean something.</p>
@@ -28,6 +28,6 @@
 <p>After every class you get a zone report: minutes in each zone, your peak, your average. By week four you have a dozen of them. Put two side by side, the same format a few weeks apart. Most new members see the same workout land a zone lower, or the same zone hold longer. That is the moment training stops feeling like punishment and starts feeling like progress.</p>
 
 <h2>The one habit</h2>
-<p>Here it is: book your next class before you leave. Of the 214 January starters, the ones who did it in their first month were nearly twice as likely as the rest to still be training in April. Do it on the screen by the door, on your phone in the locker room, or just tell whoever is at the desk.</p>
+<p>Here it is: book your next class before you leave. Of the 43 January starters, the ones who did it in their first month were nearly twice as likely as the rest to still be training in April. Do it on the screen by the door, on your phone in the locker room, or just tell whoever is at the desk.</p>
 <p>If you have not taken your first class yet, it is free. <a href="{resolve('/contact/')}">Pick a time</a>, borrow a strap, and when you are ready for more, start with the <a href="{resolve('/pricing/')}">Starter 8</a>. Eight classes a month covers two a week. Once three a week sticks, Unlimited is the better deal.</p>
 <p><em>Theo Lindqvist, Row lead and new member coach</em></p>

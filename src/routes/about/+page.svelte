@@ -21,8 +21,8 @@
       <div class="wrap">
         <ul>
           <li><strong>2017</strong><span>Doors opened</span></li>
-          <li><strong>1,300+</strong><span>Members</span></li>
-          <li><strong>11</strong><span>Full-time coaches</span></li>
+          <li><strong>200+</strong><span>Members</span></li>
+          <li><strong>6</strong><span>Full-time coaches</span></li>
           <li><strong>1.2M</strong><span>Minutes trained last year</span></li>
         </ul>
       </div>
@@ -38,7 +38,7 @@
           <p>Back in the spring of 2017, Dani was coaching sprint intervals at a big-box gym and Marcus was running a strength program out of a garage in Globeville. They kept meeting the same people: members who worked hard, never saw results, and had no idea whether today was an easy day or a hard one.</p>
           <p>Their answer was a heart-rate strap and a screen. If everyone in the room could see their own effort in color, coaches could stop guessing, members could stop sandbagging, and a beginner could train next to a triathlete without either one feeling out of place.</p>
           <p>They signed a lease on a former tire shop in RiNo with a leaking roof and a very good loading door. The first classes ran on nine secondhand bikes and a borrowed sound system. Forty people came the first week. Most of them still train here.</p>
-          <p>Surgehall has grown into five formats, eleven coaches, and a recovery room upstairs, but the idea has not changed: every class is coded by zone, every coach knows your numbers, and nobody coasts.</p>
+          <p>Surgehall has grown into five formats, six coaches, and a recovery room upstairs, but the idea has not changed: every class is coded by zone, every coach knows your numbers, and nobody coasts.</p>
         </div>
       </div>
     </section>
@@ -54,7 +54,7 @@
           <li class="z2"><span class="year">2019</span><div><h3>The Iron floor opens</h3><p>Marcus moves his strength program in, and the back half of the building becomes racks, platforms, and a very loud PR bell.</p></div></li>
           <li class="z3"><span class="year">2020</span><div><h3>Class in the parking lot</h3><p>Outdoor Ignite runs in painted boxes on the asphalt for eleven months. The zone screen moves to a truck trailer.</p></div></li>
           <li class="z4"><span class="year">2022</span><div><h3>Coaching goes one to one</h3><p>Kofi Mensah builds the Athlete program: threshold tests, custom zones, and twelve-week plans.</p></div></li>
-          <li class="z5"><span class="year">2024</span><div><h3>Row and the recovery room</h3><p>A second floor opens with twenty rowers, a sauna, and two cold plunges. Membership passes a thousand.</p></div></li>
+          <li class="z5"><span class="year">2024</span><div><h3>Row and the recovery room</h3><p>A second floor opens with twenty rowers, a sauna, and two cold plunges. Membership passes 150.</p></div></li>
         </ol>
       </div>
     </section>

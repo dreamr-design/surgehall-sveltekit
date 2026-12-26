@@ -34,7 +34,7 @@
         </div>
         <div class="hero-stats">
           <div><strong>28</strong><span>Classes every week</span></div>
-          <div><strong>1,300+</strong><span>Members on the floor</span></div>
+          <div><strong>200+</strong><span>Members on the floor</span></div>
           <div><strong>4.9</strong><span>Average class rating</span></div>
         </div>
       </div>
@@ -63,7 +63,7 @@
         <div class="section-head">
           <p class="kicker">Five formats</p>
           <h2 id="classes-title">Pick a class. <span class="slant">Pick a zone.</span></h2>
-          <p class="lead muted">Each format has a peak zone, shown on the meter. Mix them however you like: most members land on three Ignite or Iron sessions and one Flow a week.</p>
+          <p class="lead muted">Each format has a peak zone, shown on the meter. Mix them however you like: most members land on one hard class, one Iron and one Flow a week.</p>
         </div>
         <div class="classes">
           <article class="class-card z5">
@@ -208,7 +208,7 @@
           <a class="btn btn--ink" href="{resolve('/pricing/')}">See the Athlete plan <span class="arr" aria-hidden="true">&rarr;</span></a>
         </div>
         <figure class="chart">
-          <figcaption><span>Ignite 45, member 0412</span><span>Avg 158 bpm, 6 min in Z5</span></figcaption>
+          <figcaption><span>Ignite 45, member 0118</span><span>Avg 158 bpm, 6 min in Z5</span></figcaption>
           <svg viewBox="0 0 560 260" role="img" aria-labelledby="chart-t chart-d">
             <title id="chart-t">Heart rate across one Ignite class</title>
             <desc id="chart-d">The line warms up through zones 1 and 2, then spikes into zone 5 six times during intervals before cooling back down to zone 1 by minute 45.</desc>
@@ -230,17 +230,17 @@
         </div>
         <div class="bibs">
           <figure class="bib">
-            <div class="bib__top"><span>Surgehall, Denver</span><strong>0412</strong></div>
+            <div class="bib__top"><span>Surgehall, Denver</span><strong>0118</strong></div>
             <blockquote>I have tried every big-box gym in this city. Surgehall is the first place where someone noticed I was sandbagging and told me so, kindly. I have not missed a Tuesday Ignite in two years.</blockquote>
             <footer><figcaption><cite>Renata C.</cite>Member since 2022</figcaption><span class="pr">5K: 27:40 to 22:15</span></footer>
           </figure>
           <figure class="bib">
-            <div class="bib__top"><span>Surgehall, Denver</span><strong>0877</strong></div>
+            <div class="bib__top"><span>Surgehall, Denver</span><strong>0163</strong></div>
             <blockquote>Iron changed how I lift. Three-week blocks, every set written down, and a coach who actually remembers my numbers. I finally stopped guessing.</blockquote>
             <footer><figcaption><cite>Omar H.</cite>Member since 2023</figcaption><span class="pr">Deadlift: +85 lb</span></footer>
           </figure>
           <figure class="bib">
-            <div class="bib__top"><span>Surgehall, Denver</span><strong>1130</strong></div>
+            <div class="bib__top"><span>Surgehall, Denver</span><strong>0209</strong></div>
             <blockquote>I came for Flow because my back hurt. I stayed for Ride because the room is ridiculous fun. My resting heart rate is down eleven beats.</blockquote>
             <footer><figcaption><cite>Lauren P.</cite>Member since 2024</figcaption><span class="pr">Resting HR: 72 to 61</span></footer>
           </figure>
